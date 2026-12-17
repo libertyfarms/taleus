@@ -12,6 +12,8 @@ on:
       - 'yarn.lock'
       - '.github/workflows/build-ios.yml'
   workflow_dispatch:
+  push:            # TEMPORARY: fork test only
+    branches: [ci/ios-build-2]
 
 permissions:
   contents: read
